@@ -1,20 +1,8 @@
 
 
 ### 📊 엣지용 소형 모델 성능 비교 요약
+<img width="438" height="345" alt="image" src="https://github.com/user-attachments/assets/73b9cbac-4664-4f0f-81c5-b1068792455d" />
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-특징 | Qwen2.5-1.5B | Llama 3.2 3B | DeepSeek-R1-Distill-Qwen-1.5B
--- | -- | -- | --
-파라미터 크기 | 1.54B | 3.21B | 1.5B
-주요 특징 | 코딩, 수학 문제 해결에 강점, 18T 토큰 학습 | 엣지 디바이스 최적화, 지시 수행, 도구 사용, 요약 능력 우수 | 수학 및 논리적 추론 특화, 교사 모델(DeepSeek-R1)의 능력 증류
-강점 | - 동급 대비 우수한 코딩 및 수학 성능- 긴 문맥 지원 (최대 128k)- 보수적인 도구 호출 판단력 | - 동급 최고 수준의 일반 지능 및 추론 능력 (ARC)- 뛰어난 도구 활용 능력 (BFCL)- 긴 문맥에서 정보 검색 능력 우수 (Needle-in-a-haystack) | - 압도적인 수학 문제 해결 능력 (AIME, MATH-500)- 논리적 사고가 필요한 작업에 탁월
-약점 | - 초기 버전(Qwen2)의 경우 일반 상식(MMLU) 성능 저조 이슈 존재 | - 수학 및 복합 추론 영역에서는 상대적 약세- 과도한 도구 호출 경향 (자제력 부족) | - 일반적인 언어 처리 및 다국어(한국어 포함) 능력 부족- 코딩 벤치마크(LiveCodeBench)에서는 상대적으로 낮은 점수
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ---
 
