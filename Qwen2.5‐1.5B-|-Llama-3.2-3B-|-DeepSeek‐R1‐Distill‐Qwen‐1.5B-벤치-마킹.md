@@ -1,7 +1,7 @@
 
 
 ### 📊 엣지용 소형 모델 성능 비교 요약
-<img width="438" height="345" alt="image" src="https://github.com/user-attachments/assets/73b9cbac-4664-4f0f-81c5-b1068792455d" />
+<img width="488" height="395" alt="image" src="https://github.com/user-attachments/assets/73b9cbac-4664-4f0f-81c5-b1068792455d" />
 
 
 ---
