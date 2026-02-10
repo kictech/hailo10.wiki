@@ -109,6 +109,7 @@ curl http://localhost:8000/api/pull \
      -d '{"model": "manifests:llama3.2"}'
 
 ```
+<img width="832" height="439" alt="image" src="https://github.com/user-attachments/assets/e4ed5e4f-fff4-4710-9caa-812edebb0cf8" />
 
 ---
 
