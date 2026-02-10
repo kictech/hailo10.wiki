@@ -1,5 +1,5 @@
 ---
-
+참고 : https://www.raspberrypi.com/documentation/computers/ai.html
 
 ## 1. 개요
 
