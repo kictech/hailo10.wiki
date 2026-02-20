@@ -2,6 +2,41 @@
 
 ---
 
+<img width="979" height="666" alt="image" src="https://github.com/user-attachments/assets/e393d1de-a760-4621-8e7c-57b06aee34d1" />
+
+{
+    "rpicam-apps":
+    {
+        "lores":
+        {
+            "width": 640,
+            "height": 640,
+            "format": "rgb"
+        }
+    },
+
+    "hailo_yolo_inference":
+    {
+        "hef_file_10": "/usr/share/hailo-models/yolov8m_h10.hef",
+        "hef_file_8L": "/usr/share/hailo-models/yolov8s_h8l.hef",
+        "hef_file_8": "/usr/share/hailo-models/yolov8s_h8.hef",
+        "max_detections": 20,
+        "threshold": 0.4,
+
+        "temporal_filter":
+        {
+            "tolerance": 0.1,
+            "factor": 0.75,
+            "visible_frames": 6,
+            "hidden_frames": 3
+        }
+    },
+
+    "object_detect_draw_cv":
+    {
+        "line_thickness" : 2
+    }
+}
 ### 1. `rpicam-apps`: 입력 영상 설정
 
 카메라에서 찍은 원본 영상을 AI 모델이 읽을 수 있는 크기로 변환하는 설정이다.
